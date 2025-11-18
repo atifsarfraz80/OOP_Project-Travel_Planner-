@@ -1,0 +1,37 @@
+2
+northern
+10-01-2021
+10-01-2022
+1000
+1900
+2
+hunza
+100
+kazakhstan
+1800
+3
+underwear
+Not Packed
+socks
+Not Packed
+glasses
+Not Packed
+
+hunza
+10-09-2023
+10-08-1000
+2000
+6200
+2
+afghanistan
+200
+russia
+6000
+3
+underwear
+Not Packed
+charger
+Not Packed
+powerbank
+Packed
+
